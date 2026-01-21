@@ -1,7 +1,7 @@
 ---
 title: 10个高频问题，一次讲清楚
-type: draft
-status: draft
+type: article
+status: ready
 updated_at: 2026-01-20
 tags: [FAQ, 高频问答]
 ---
@@ -19,5 +19,8 @@ tags: [FAQ, 高频问答]
 9. 如何避免被骗？
 10. 该选哪种渠道？
 
+## 合规提示
+本文仅供参考，不构成医疗建议。
+
 ## CTA
-需要“FAQ卡片”？可索取。
+需要《FAQ卡片》可索取。
