@@ -2,6 +2,7 @@
 title: 术后注意事项与复查节点
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [术后护理, 复查]
 ---
@@ -14,3 +15,4 @@ tags: [术后护理, 复查]
 
 ## CTA
 领取《效果追踪表》
+

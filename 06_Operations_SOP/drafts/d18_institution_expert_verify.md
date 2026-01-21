@@ -2,6 +2,7 @@
 title: “专家团队怎么辨伪？”三步核验
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [专家核验, 信任]
 ---
@@ -14,3 +15,4 @@ tags: [专家核验, 信任]
 
 ## CTA
 领取《核验清单卡片》。
+

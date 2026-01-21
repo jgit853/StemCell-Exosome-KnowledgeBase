@@ -2,6 +2,7 @@
 title: 评估到预约的闭环（最短路径）
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [闭环, 转化]
 ---
@@ -15,3 +16,4 @@ tags: [闭环, 转化]
 
 ## CTA
 提交《分诊评估表》
+

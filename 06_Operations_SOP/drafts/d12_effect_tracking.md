@@ -2,6 +2,7 @@
 title: 效果追踪表（可打印）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [追踪表, 运营]
 ---
@@ -18,3 +19,4 @@ tags: [追踪表, 运营]
 
 ## CTA
 需要电子版可索取。
+

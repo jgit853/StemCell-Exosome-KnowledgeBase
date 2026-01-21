@@ -2,6 +2,7 @@
 title: “会不会有副作用？”安全担忧回应模板
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [安全担忧, 话术]
 ---
@@ -16,3 +17,4 @@ tags: [安全担忧, 话术]
 
 ## CTA
 领取《禁忌症清单》。
+

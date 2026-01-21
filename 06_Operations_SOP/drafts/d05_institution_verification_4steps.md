@@ -2,6 +2,7 @@
 title: 4步验证法：如何选靠谱机构（可执行清单）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [机构核验, 合规]
 ---
@@ -22,3 +23,4 @@ tags: [机构核验, 合规]
 
 ## CTA
 需要《核验清单卡片》可索取。
+

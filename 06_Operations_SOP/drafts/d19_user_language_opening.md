@@ -2,6 +2,7 @@
 title: 开头怎么写更有共鸣（用户原话模板）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [写作模板, 共鸣]
 ---
@@ -20,3 +21,4 @@ tags: [写作模板, 共鸣]
 
 ## CTA
 领取《用户语言库》。
+

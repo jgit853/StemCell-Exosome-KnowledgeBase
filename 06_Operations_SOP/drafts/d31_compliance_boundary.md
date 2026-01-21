@@ -2,6 +2,7 @@
 title: 合规边界怎么讲才安全？
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [合规, 话术]
 ---
@@ -15,3 +16,4 @@ tags: [合规, 话术]
 
 ## CTA
 领取《合规边界清单》
+

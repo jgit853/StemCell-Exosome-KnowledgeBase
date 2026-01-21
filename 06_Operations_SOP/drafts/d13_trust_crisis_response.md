@@ -2,6 +2,7 @@
 title: “央视曝光”怎么回答？（合规回应框架）
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [信任危机, 合规]
 ---
@@ -16,3 +17,4 @@ tags: [信任危机, 合规]
 
 ## 一句话版本
 “曝光是好事，它能帮用户识别不合规机构。真正合规的机构经得起资质与流程核验。”
+

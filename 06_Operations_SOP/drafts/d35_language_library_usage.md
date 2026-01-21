@@ -2,6 +2,7 @@
 title: 用户原话怎么用？提高共鸣的3种写法
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [写作, 共鸣]
 ---
@@ -14,3 +15,4 @@ tags: [写作, 共鸣]
 
 ## CTA
 领取《用户语言库》
+

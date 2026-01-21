@@ -2,6 +2,7 @@
 title: 机构核验清单卡片（可直接发给用户）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [卡片, 合规]
 ---
@@ -16,3 +17,4 @@ tags: [卡片, 合规]
 
 ## CTA
 需要电子版卡片可索取。
+

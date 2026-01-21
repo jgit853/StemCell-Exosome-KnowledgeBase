@@ -2,6 +2,7 @@
 title: 7个红旗信号：一眼识破不靠谱
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [红旗信号, 风险]
 ---
@@ -18,3 +19,4 @@ tags: [红旗信号, 风险]
 
 ## CTA
 领取《核验清单卡片》
+

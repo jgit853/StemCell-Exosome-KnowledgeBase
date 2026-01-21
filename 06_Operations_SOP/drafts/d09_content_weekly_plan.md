@@ -2,6 +2,7 @@
 title: 最小内容周计划（每周4篇）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [内容计划, 运营]
 ---
@@ -18,3 +19,4 @@ tags: [内容计划, 运营]
 
 ## CTA
 领取《内容排期表》。
+

@@ -2,6 +2,7 @@
 title: 10个高频问题，一次讲清楚
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [FAQ, 高频问答]
 ---
@@ -24,3 +25,4 @@ tags: [FAQ, 高频问答]
 
 ## CTA
 需要《FAQ卡片》可索取。
+

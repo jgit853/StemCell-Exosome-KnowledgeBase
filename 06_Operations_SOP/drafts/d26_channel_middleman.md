@@ -2,6 +2,7 @@
 title: 中间商差价链路：你多付的钱去哪了？
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [渠道, 价格]
 ---
@@ -17,3 +18,4 @@ tags: [渠道, 价格]
 
 ## CTA
 领取《渠道选择清单》
+

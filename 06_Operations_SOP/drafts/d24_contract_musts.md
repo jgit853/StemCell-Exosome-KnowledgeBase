@@ -2,6 +2,7 @@
 title: 合同必写5件事（签之前务必看）
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [合同, 风险控制]
 ---
@@ -16,3 +17,4 @@ tags: [合同, 风险控制]
 
 ## CTA
 领取《合同审查清单》
+

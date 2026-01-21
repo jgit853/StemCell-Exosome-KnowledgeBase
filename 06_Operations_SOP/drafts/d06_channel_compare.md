@@ -2,6 +2,7 @@
 title: 医美 vs 机构 vs 医院：如何选择更安全
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [渠道对比, 选择指南]
 ---
@@ -32,3 +33,4 @@ tags: [渠道对比, 选择指南]
 
 ## CTA
 需要《渠道选择清单》可索取。
+

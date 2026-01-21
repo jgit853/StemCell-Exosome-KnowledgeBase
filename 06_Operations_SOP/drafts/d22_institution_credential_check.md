@@ -2,6 +2,7 @@
 title: 资质怎么查？3分钟核验路径
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [资质核验, 合规]
 ---
@@ -15,3 +16,4 @@ tags: [资质核验, 合规]
 
 ## CTA
 领取《机构核验清单》
+

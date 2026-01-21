@@ -2,6 +2,7 @@
 title: 细胞质量怎么判断？三项硬指标
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [质量, 质检]
 ---
@@ -14,3 +15,4 @@ tags: [质量, 质检]
 
 ## CTA
 领取《质检说明模板》
+

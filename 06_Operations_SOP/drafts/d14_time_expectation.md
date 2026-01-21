@@ -2,6 +2,7 @@
 title: “多久见效”该怎么说（预期管理模板）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [预期管理, 话术]
 ---
@@ -18,3 +19,4 @@ tags: [预期管理, 话术]
 
 ## CTA
 领取《效果时间线》。
+

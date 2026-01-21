@@ -2,6 +2,7 @@
 title: 费用构成表（空白可填版）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [表格, 价格]
 ---
@@ -18,3 +19,4 @@ tags: [表格, 价格]
 
 ## CTA
 需要《费用明细表模板》可索取。
+

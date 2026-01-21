@@ -2,6 +2,7 @@
 title: 骗局复盘：为什么90%的人会中招
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [骗局复盘, 信任]
 ---
@@ -14,3 +15,4 @@ tags: [骗局复盘, 信任]
 
 ## CTA
 领取《核验清单》
+

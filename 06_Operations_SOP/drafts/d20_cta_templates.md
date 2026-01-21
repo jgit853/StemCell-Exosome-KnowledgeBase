@@ -2,6 +2,7 @@
 title: CTA模板（合规版）
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [CTA, 合规]
 ---
@@ -14,3 +15,4 @@ tags: [CTA, 合规]
 - 提交《分诊评估表》
 
 避免承诺疗效与夸大表述。
+

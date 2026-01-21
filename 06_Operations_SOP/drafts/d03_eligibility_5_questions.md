@@ -2,6 +2,7 @@
 title: 5个问题判断你是否适合（自测清单）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [适用性, 自测, 风险]
 ---
@@ -34,3 +35,4 @@ tags: [适用性, 自测, 风险]
 
 ## CTA
 需要《分诊评估表》可索取。
+

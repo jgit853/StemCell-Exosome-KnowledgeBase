@@ -2,6 +2,7 @@
 title: “免费/超低价干细胞”的真相：为什么一出现就该跑
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [误区粉碎, 价格, 风险]
 ---
@@ -44,3 +45,4 @@ tags: [误区粉碎, 价格, 风险]
 
 ## CTA
 需要《机构核验清单》可索取。
+

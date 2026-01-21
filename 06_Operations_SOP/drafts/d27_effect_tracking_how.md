@@ -2,6 +2,7 @@
 title: 如何科学追踪效果？一张表搞定
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [追踪, 评估]
 ---
@@ -14,3 +15,4 @@ tags: [追踪, 评估]
 
 ## CTA
 领取《效果追踪表》
+

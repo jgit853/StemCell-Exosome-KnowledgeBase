@@ -2,6 +2,7 @@
 title: 风险分级怎么说？（合规表达模板）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [安全, 合规]
 ---
@@ -19,3 +20,4 @@ tags: [安全, 合规]
 
 ## CTA
 领取《禁忌症清单》
+

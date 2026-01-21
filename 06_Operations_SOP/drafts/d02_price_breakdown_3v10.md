@@ -2,6 +2,7 @@
 title: “3万 vs 10万”差在哪？一张表看懂费用构成
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [价格拆解, 费用透明]
 ---
@@ -41,3 +42,4 @@ tags: [价格拆解, 费用透明]
 
 ## CTA
 需要《费用明细表模板》可索取。
+

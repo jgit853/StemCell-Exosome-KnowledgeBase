@@ -2,6 +2,7 @@
 title: 效果预期管理：哪些能改善、哪些不能
 type: draft
 status: draft
+visibility: internal
 updated_at: 2026-01-20
 tags: [预期管理, 效果]
 ---
@@ -14,3 +15,4 @@ tags: [预期管理, 效果]
 
 ## CTA
 领取《效果时间线》
+

@@ -2,6 +2,7 @@
 title: 合同必须写清的5件事（清单版）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [合同, 风险控制]
 ---
@@ -19,3 +20,4 @@ tags: [合同, 风险控制]
 
 ## CTA
 需要《合同审查清单》可索取。
+

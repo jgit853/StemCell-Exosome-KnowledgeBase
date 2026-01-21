@@ -2,6 +2,7 @@
 title: 打完多久能见效？真实时间线（不是第二天见效）
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [效果时间线, 预期管理]
 ---
@@ -33,3 +34,4 @@ tags: [效果时间线, 预期管理]
 
 ## CTA
 需要《效果追踪表》可索取。
+

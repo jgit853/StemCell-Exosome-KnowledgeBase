@@ -2,6 +2,7 @@
 title: 案例复盘模板：从问题到结果的完整链路
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [案例, 复盘]
 ---
@@ -23,3 +24,4 @@ tags: [案例, 复盘]
 
 ## CTA
 获取《完整评估报告模板》。
+

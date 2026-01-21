@@ -2,6 +2,7 @@
 title: 低价陷阱三件套：偷换概念/削减剂量/费用拆分
 type: article
 status: ready
+visibility: public
 updated_at: 2026-01-20
 tags: [价格陷阱, 反骗局]
 ---
@@ -20,3 +21,4 @@ tags: [价格陷阱, 反骗局]
 
 ## CTA
 领取《费用明细表模板》
+
