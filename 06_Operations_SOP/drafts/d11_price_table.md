@@ -1,7 +1,7 @@
 ---
 title: 费用构成表（空白可填版）
-type: draft
-status: draft
+type: article
+status: ready
 updated_at: 2026-01-20
 tags: [表格, 价格]
 ---
@@ -15,3 +15,6 @@ tags: [表格, 价格]
 | 临床操作与监护 |  |  |
 | 机构运营与研发 |  |  |
 | 术后管理与随访 |  |  |
+
+## CTA
+需要《费用明细表模板》可索取。
